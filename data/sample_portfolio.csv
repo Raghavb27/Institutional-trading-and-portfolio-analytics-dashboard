@@ -1,0 +1,10 @@
+ticker,shares,avg_cost,asset_class
+AAPL,50,165.20,Equity
+MSFT,40,310.50,Equity
+JPM,60,145.75,Equity
+XOM,80,95.40,Equity
+JNJ,45,155.00,Equity
+PG,35,148.30,Equity
+AGG,200,98.10,Fixed Income
+GLD,30,185.60,Commodities
+CASH,1,25000.00,Cash

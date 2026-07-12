@@ -1,0 +1,4 @@
+{
+  "Diversified": ["AAPL", "MSFT", "GOOGL", "AMZN", "NVDA", "JPM", "XOM", "JNJ"],
+  "Tech": ["AAPL", "MSFT", "GOOGL", "NVDA", "META", "AMZN"]
+}
